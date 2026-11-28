@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #111827;
+  --color-midnight: #172554;
+  --color-purple-brand: #7357F5;
+  --color-purple-dark: #5B3DF5;
+  --color-lavender: #F2EFFF;
+  --color-surface: #F7F8FC;
+  --color-ink: #182230;
+  --color-ink-muted: #475467;
+  --color-success: #16A36A;
+  --color-border-subtle: #E4E7EC;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-ink);
+    background-color: #ffffff;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+    color: var(--color-navy);
+  }
+}
+
+/* Editorial utility polish */
+.editorial-prose p {
+  line-height: 1.75;
+  color: #344054;
+}
+
+.editorial-prose h2 {
+  scroll-margin-top: 6rem;
+}
+
+.editorial-prose h3 {
+  scroll-margin-top: 6rem;
+}
+
+/* Subtle dot-grid editorial texture */
+.editorial-grid-bg {
+  background-image: radial-gradient(rgba(17, 24, 39, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbar for comparison tables */
+.table-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+.table-scroll::-webkit-scrollbar-track {
+  background: #f2f4f7;
+  border-radius: 9999px;
+}
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

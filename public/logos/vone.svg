@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Vone App Logo">
+  <defs>
+    <linearGradient id="g-vone-svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B3DF5" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g-vone-svg)" />
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+  <circle cx="50" cy="14" r="4" fill="#FFFFFF" fill-opacity="0.85" />
+  <text x="32" y="41" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">V</text>
+</svg>
